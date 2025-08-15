@@ -1,2 +1,0 @@
-# super-fortnight
-Rini Islam
